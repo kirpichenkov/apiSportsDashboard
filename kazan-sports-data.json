@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "source": "wikipedia, volley.ru, khl.ru, premierliga.ru, vtb-league.com",
+    "updated": "2025-04-02",
+    "description": "Позиции казанских клубов в чемпионатах по итогам сезонов"
+  },
+  "teams": [
+    {
+      "key": "zenit",
+      "name": "Зенит-Казань",
+      "sport": "Волейбол",
+      "league": "Суперлига",
+      "color": "#00AEEF",
+      "badge": "https://upload.wikimedia.org/wikipedia/ru/2/2e/Zenit-Kazan_Logo.png",
+      "seasons": [
+        { "season": "2009/10", "place": 1, "note": "Чемпион" },
+        { "season": "2010/11", "place": 1, "note": "Чемпион" },
+        { "season": "2011/12", "place": 1, "note": "Чемпион" },
+        { "season": "2012/13", "place": 3, "note": "Бронза" },
+        { "season": "2013/14", "place": 1, "note": "Чемпион" },
+        { "season": "2014/15", "place": 1, "note": "Чемпион" },
+        { "season": "2015/16", "place": 1, "note": "Чемпион" },
+        { "season": "2016/17", "place": 1, "note": "Чемпион" },
+        { "season": "2017/18", "place": 1, "note": "Чемпион" },
+        { "season": "2018/19", "place": 2, "note": "Серебро" },
+        { "season": "2019/20", "place": 2, "note": "Серебро" },
+        { "season": "2020/21", "place": 4, "note": "Полуфинал" },
+        { "season": "2021/22", "place": 3, "note": "Бронза" },
+        { "season": "2022/23", "place": 1, "note": "Чемпион" },
+        { "season": "2023/24", "place": 1, "note": "Чемпион" },
+        { "season": "2024/25", "place": 1, "note": "Чемпион" }
+      ]
+    },
+    {
+      "key": "akbars",
+      "name": "Ак Барс",
+      "sport": "Хоккей",
+      "league": "КХЛ (Кубок Гагарина)",
+      "color": "#00A651",
+      "badge": "https://upload.wikimedia.org/wikipedia/ru/1/1c/%D0%90%D0%BA_%D0%91%D0%B0%D1%80%D1%81_%D0%BB%D0%BE%D0%B3%D0%BE.png",
+      "note": "Место определяется по стадии плей-офф: 1=победитель, 2=финалист, 3–4=полуфинал, 5–8=четвертьфинал, 9–16=первый раунд",
+      "seasons": [
+        { "season": "2009/10", "place": 1, "note": "Кубок Гагарина" },
+        { "season": "2010/11", "place": 9, "note": "1/8 финала" },
+        { "season": "2011/12", "place": 5, "note": "1/4 финала" },
+        { "season": "2012/13", "place": 5, "note": "1/4 финала" },
+        { "season": "2013/14", "place": 9, "note": "1/8 финала" },
+        { "season": "2014/15", "place": 2, "note": "Финалист" },
+        { "season": "2015/16", "place": 9, "note": "1/8 финала" },
+        { "season": "2016/17", "place": 5, "note": "1/4 финала" },
+        { "season": "2017/18", "place": 1, "note": "Кубок Гагарина" },
+        { "season": "2018/19", "place": 5, "note": "1/4 финала" },
+        { "season": "2019/20", "place": 2, "note": "Серебро (сезон прерван, COVID)" },
+        { "season": "2020/21", "place": 5, "note": "1/4 финала" },
+        { "season": "2021/22", "place": 5, "note": "1/4 финала" },
+        { "season": "2022/23", "place": 2, "note": "Финалист" },
+        { "season": "2023/24", "place": 9, "note": "1/8 финала" },
+        { "season": "2024/25", "place": 5, "note": "1/4 финала" }
+      ]
+    },
+    {
+      "key": "unics",
+      "name": "УНИКС",
+      "sport": "Баскетбол",
+      "league": "Единая лига ВТБ / ПБЛ",
+      "color": "#FF8C00",
+      "badge": "https://upload.wikimedia.org/wikipedia/ru/d/da/BC_UNICS_logo.png",
+      "seasons": [
+        { "season": "2009/10", "place": 3, "note": "Бронза" },
+        { "season": "2010/11", "place": 3, "note": "Бронза" },
+        { "season": "2011/12", "place": 5, "note": "5-е место" },
+        { "season": "2012/13", "place": 6, "note": "6-е место" },
+        { "season": "2013/14", "place": 3, "note": "Бронза" },
+        { "season": "2014/15", "place": 6, "note": "6-е место" },
+        { "season": "2015/16", "place": 2, "note": "Серебро" },
+        { "season": "2016/17", "place": 5, "note": "5-е место" },
+        { "season": "2017/18", "place": 4, "note": "4-е место" },
+        { "season": "2018/19", "place": 3, "note": "Бронза" },
+        { "season": "2019/20", "place": 5, "note": "5-е место (сезон прерван)" },
+        { "season": "2020/21", "place": 2, "note": "Серебро" },
+        { "season": "2021/22", "place": 3, "note": "Бронза" },
+        { "season": "2022/23", "place": 1, "note": "Чемпион" },
+        { "season": "2023/24", "place": 2, "note": "Серебро" },
+        { "season": "2024/25", "place": 3, "note": "Бронза" }
+      ]
+    },
+    {
+      "key": "rubin",
+      "name": "Рубин",
+      "sport": "Футбол",
+      "league": "РПЛ",
+      "color": "#C41E3A",
+      "badge": "https://upload.wikimedia.org/wikipedia/ru/1/1b/Rubin_Kazan_Logo.png",
+      "seasons": [
+        { "season": "2010", "place": 3, "note": "Бронза" },
+        { "season": "2011/12", "place": 6, "note": "6-е место" },
+        { "season": "2012/13", "place": 6, "note": "6-е место" },
+        { "season": "2013/14", "place": 8, "note": "8-е место" },
+        { "season": "2014/15", "place": 5, "note": "5-е место" },
+        { "season": "2015/16", "place": 12, "note": "12-е место" },
+        { "season": "2016/17", "place": 9, "note": "9-е место" },
+        { "season": "2017/18", "place": 11, "note": "11-е место" },
+        { "season": "2018/19", "place": 14, "note": "14-е место" },
+        { "season": "2019/20", "place": 10, "note": "10-е место" },
+        { "season": "2020/21", "place": 4, "note": "4-е место" },
+        { "season": "2021/22", "place": 15, "note": "Вылет в ФНЛ" },
+        { "season": "2022/23", "place": null, "note": "Первая лига (не в РПЛ)" },
+        { "season": "2023/24", "place": 11, "note": "11-е место" },
+        { "season": "2024/25", "place": 9, "note": "9-е место" }
+      ]
+    }
+  ]
+}
